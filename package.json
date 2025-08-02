@@ -1,0 +1,17 @@
+{
+  "name": "node",
+  "version": "0.0.1",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "author": "an0ther777",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "axois": "^0.0.1-security",
+    "body-parser": "^2.2.0",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0"
+  }
+}
